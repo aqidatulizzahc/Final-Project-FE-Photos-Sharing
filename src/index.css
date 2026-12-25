@@ -1,0 +1,102 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/manrope";
+
+:root {
+  color-scheme: light;
+
+  --background: #faf8f6;
+  --foreground: #171717;
+  --card: #ffffff;
+  --card-foreground: #171717;
+  --popover: #ffffff;
+  --popover-foreground: #171717;
+  --primary: #d62f3c;
+  --primary-foreground: #ffffff;
+  --secondary: #f4f0ec;
+  --secondary-foreground: #171717;
+  --muted: #f4f0ec;
+  --muted-foreground: #6c6c6c;
+  --accent: #f4f0ec;
+  --accent-foreground: #171717;
+  --accent-bright: #e83946;
+  --destructive: #d62f3c;
+  --destructive-foreground: #ffffff;
+  --border: #ece8e5;
+  --input: #ece8e5;
+  --ring: #e83946;
+  --radius: 0.75rem;
+  --shadow-card: 0 2px 12px rgb(23 23 23 / 0.05);
+}
+
+@theme inline {
+  --font-sans: "Manrope Variable", system-ui, sans-serif;
+  --font-heading: var(--font-sans);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent-bright: var(--accent-bright);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --radius-control: 0.75rem;
+  --radius-avatar: 0.875rem;
+  --radius-story: 1.125rem;
+  --radius-photo: 1.25rem;
+  --radius-card: 1.5rem;
+  --radius-sm: calc(var(--radius) * 0.667);
+  --radius-md: var(--radius);
+  --radius-lg: var(--radius-avatar);
+  --radius-xl: var(--radius-story);
+  --radius-2xl: var(--radius-photo);
+  --radius-3xl: var(--radius-card);
+
+  --shadow-card: var(--shadow-card);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    @apply font-sans;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-synthesis: none;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
